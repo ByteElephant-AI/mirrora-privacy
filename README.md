@@ -9,7 +9,6 @@ This Privacy Policy explains how Mirrora AI (“Mirrora”, “we”, “us”) 
 ## 1. Information You Provide
 
 - Your name (used for personalization within the app)
-- Your date of birth (used to verify minimum age requirement)
 - Messages you send during conversations
 
 ---
@@ -17,7 +16,6 @@ This Privacy Policy explains how Mirrora AI (“Mirrora”, “we”, “us”) 
 ## 2. How Information Is Used
 
 - To personalize your in-app experience
-- To verify that you meet the 18+ age requirement
 - To generate AI responses
 - To improve app stability and functionality
 
